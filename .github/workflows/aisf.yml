@@ -196,8 +196,8 @@ jobs:
 
       - name: Rename APKs with version
         run: |
-          mv app/build/outputs/apk/full/release/*.apk boost-${VERSION}.apk
-          mv wear/build/outputs/apk/full/release/*.apk boost-wear-${VERSION}.apk
+          mv app/build/outputs/apk/full/release/*.apk aisf-${VERSION}.apk
+          mv wear/build/outputs/apk/full/release/*.apk aisf-wear-${VERSION}.apk
 
       - name: Retrieving Google Drive access token
         run: |
